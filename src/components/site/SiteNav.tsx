@@ -21,11 +21,21 @@ export default function SiteNav({ overVideo = false }: { overVideo?: boolean }) 
 
   useEffect(() => {
     if (!overVideo) return;
-    const onScroll = () =>
-      setPastHero(window.scrollY > Math.max(window.innerHeight * 0.72, 320));
+    const onScroll = () => {
+      const hero = document.querySelector<HTMLElement>('.doc-hero');
+      const heroHeight = hero
+        ? hero.getBoundingClientRect().height
+        : window.innerHeight * 0.72;
+      const threshold = Math.max(heroHeight - 96, 140);
+      setPastHero(window.scrollY > threshold);
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
   }, [overVideo]);
 
   // Lock page scroll while the full-screen menu is open
@@ -72,7 +82,7 @@ export default function SiteNav({ overVideo = false }: { overVideo?: boolean }) 
               href="/#contact"
               className="s-btn s-btn--primary s-btn--sm navbar__cta-desktop"
             >
-              Request a proposal
+              Share your brief
             </a>
             <button
               type="button"
@@ -118,7 +128,7 @@ export default function SiteNav({ overVideo = false }: { overVideo?: boolean }) 
                 className="s-btn s-btn--primary s-btn--block"
                 onClick={close}
               >
-                Request a proposal
+                Share your brief
               </a>
               <div className="mobile-drawer__meta">
                 <div className="mobile-drawer__contact">

@@ -169,7 +169,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     title:
       'UCC & Ministry of ICT — Data Protection and Privacy CEO Conference 2025',
     summary:
-      'For the 2025 Data Protection and Privacy CEO Conference convened by the Uganda Communications Commission (UCC), the Ministry of ICT and National Guidance, and the Personal Data Protection Office, Stratco delivered the campaign visual language, custom 3-screen LED stage architecture, outdoor venue branding, and multi-camera live broadcast production.',
+      'For the 2025 Data Protection and Privacy CEO Conference convened by UCC, the Ministry of ICT and National Guidance and the Personal Data Protection Office, Stratco shaped the campaign visuals, built the three-screen LED stage, branded the venue and ran live multi-camera production.',
     insight:
       'Data privacy is often treated as an abstract compliance checklist. We anchored the entire conference visual system around a human truth—“Privacy isn’t just technical, it’s personal” and “Your Data, Your Right”—turning the stage LED matrices, panel plinths, and live IMAG broadcast feeds into an unmistakable policy campaign.',
     client:
@@ -215,42 +215,42 @@ export const CASE_STUDIES: CaseStudy[] = [
         tag: '01 / STAGE & LED ARCHITECTURE',
         aspect: 'landscape',
         caption:
-          'Symmetrical 3-screen LED stage environment featuring the main conference wall, dual side campaign screens (“Privacy isn’t just technical, it’s personal”), circular UCC and Ministry of ICT truss roundels, custom podium, and six branded panelist plinths.',
+          'Three-screen LED stage built by Stratco — main conference wall flanked by dual campaign screens, circular UCC and Ministry of ICT truss crests, branded podium and six panellist plinths.',
       },
       {
         src: '/images/ucc/0R7A9084.jpg',
         tag: '02 / MULTI-CAMERA BROADCAST & IMAG',
         aspect: 'portrait',
         caption:
-          'Full-room live production view showing the tripod broadcast camera unit on the right, real-time IMAG screen feed on the left, and the “You search, Click, & Sign up! Every action leaves a data trail” campaign wall.',
+          'Live hall production in motion — broadcast camera unit on the right, real-time hall screen feed on the left and campaign graphics running across the room.',
       },
       {
         src: '/images/ucc/0R7A8854.jpg',
         tag: '03 / EXECUTIVE KEYNOTE ADDRESS',
         aspect: 'portrait',
         caption:
-          'Delegate perspective of the keynote address delivered from the custom UCC & Ministry of ICT podium against the main LED backdrop.',
+          'Keynote address from the custom UCC and Ministry of ICT podium, framed against the main conference LED wall.',
       },
       {
         src: '/images/ucc/0R7A8991.jpg',
         tag: '04 / HIGH-LEVEL CEO PANEL',
         aspect: 'portrait',
         caption:
-          'Five-leader executive panel discussion framed by custom-branded conference plinths and the “Myth vs. Fact” Data Protection Act 2019 educational wall.',
+          'Five chief executives on stage, framed by custom-branded plinths and the Data Protection Act 2019 “Myth vs. Fact” campaign wall.',
       },
       {
         src: '/images/ucc/0R7A8840.jpg',
         tag: '05 / EXTERIOR VENUE WAYFINDING',
         aspect: 'landscape',
         caption:
-          'Architectural reflection view of the Uganda Communications Commission (UCC) and partner feather flag array lining the venue arrival.',
+          'UCC and partner arrival flags lining the conference entrance before delegates walked into the hall.',
       },
       {
         src: '/images/ucc/0R7A8857.jpg',
         tag: '06 / LEADERSHIP PRESS DOCUMENTATION',
         aspect: 'portrait',
         caption:
-          'Telephoto executive keynote portrait captured for immediate press wire and institutional communication release.',
+          'Keynote portrait shot, edited and delivered for same-day press and institutional social channels.',
       },
     ],
     challenge:
@@ -289,7 +289,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     title:
       'Trust Empowerment Programme (TEP) — Documentary, Branding & Live Digital Coverage',
     summary:
-      'The Trust Empowerment Programme (TEP) is a financial literacy initiative equipping women across Uganda with practical money management and enterprise skills taught directly by financial experts—delivered with programme partners Finance Trust Bank, the GROW Project, Private Sector Foundation Uganda (PSFU), and The World Bank. Commissioned by implementing client Penda in 2026, Stratco executed the documentary photography and videography, programme branding, digital coverage, and real-time short-form video clips released during the sessions across 10 districts.',
+      'Ten districts of financial literacy training for women entrepreneurs in 2026 — implemented by Penda with Finance Trust Bank, GROW, PSFU and the World Bank. Stratco branded every venue, filmed each session and released short clips the same day.',
     insight:
       'Financial literacy moves from classroom theory to community action when expert instruction is paired with credible visual presence and immediate storytelling. Across 10 districts, Stratco anchored every venue with cohesive TEP branding while releasing live short-form clips straight from the sessions.',
     client: 'Penda (Implementing Organization)',
@@ -331,63 +331,63 @@ export const CASE_STUDIES: CaseStudy[] = [
         tag: '01 / FULL AUDITORIUM PLENARY',
         aspect: 'landscape',
         caption:
-          'Wide plenary view of a Trust Empowerment Programme (TEP) financial literacy session implemented by Penda with partners Finance Trust Bank, GROW, PSFU, and The World Bank.',
+          'Full plenary hall during a Trust Empowerment Programme financial literacy session — delivered by Penda with Finance Trust Bank, GROW, PSFU and the World Bank.',
       },
       {
         src: '/images/ftb/6F1A1420.jpg',
         tag: '02 / EXPERT FINANCIAL LITERACY SESSION',
         aspect: 'portrait',
         caption:
-          'Women entrepreneurs actively engaging with financial literacy specialists during one of the 10-district Trust Empowerment Programme sessions in 2026.',
+          'Women entrepreneurs engaging directly with financial specialists during one of the ten district sessions in 2026.',
       },
       {
         src: '/images/ftb/6F1A1487.jpg',
         tag: '03 / PROGRAMME BRANDING & BACKDROP',
         aspect: 'landscape',
         caption:
-          'Venue branding and pull-up display system (“Enabling Women through Financial Literacy”) deployed for the Trust Empowerment Programme.',
+          'Portable stage backdrop and pull-up display system designed by Stratco to travel cleanly across all ten district venues.',
       },
       {
         src: '/images/ftb/6F1A1298.jpg',
         tag: '04 / PARTNER COALITION IN SESSION',
         aspect: 'portrait',
         caption:
-          'Packed training hall highlighting the partnership uniting Penda, Finance Trust Bank, GROW Project, PSFU, Government of Uganda, and The World Bank.',
+          'Packed district training hall uniting Penda, Finance Trust Bank, the GROW Project, PSFU, the Government of Uganda and the World Bank.',
       },
       {
         src: '/images/ftb/6F1A1391.jpg',
         tag: '05 / DOCUMENTARY PORTRAITURE',
         aspect: 'portrait',
         caption:
-          'Documentary still of a woman entrepreneur studying financial planning materials during a district TEP workshop.',
+          'A participant working through business bookkeeping materials during a district workshop.',
       },
       {
         src: '/images/ftb/6F1A1615.jpg',
         tag: '06 / PRACTICAL FINANCIAL & MOBILE TOOLS',
         aspect: 'landscape',
         caption:
-          'Hands-on guidance walking participants through practical savings, enterprise bookkeeping, and digital banking tools.',
+          'Hands-on guidance covering savings discipline, business records and mobile banking tools.',
       },
       {
         src: '/images/ftb/6F1A2487.jpg',
         tag: '07 / DOCUMENTARY AUDIO & LIVE CLIP CAPTURE',
         aspect: 'landscape',
         caption:
-          'Expert facilitator miked for documentary videography and real-time short session clip turnarounds across the 10-district rollout.',
+          'Facilitator miked for documentary capture and same-day short clips edited straight from the field.',
       },
       {
         src: '/images/ftb/6F1A1402.jpg',
         tag: '08 / INTERACTIVE Q&A COVERAGE',
         aspect: 'portrait',
         caption:
-          'Participants raising hands during an expert-led Q&A—captured for same-session digital coverage and documentary storytelling.',
+          'Hands up across the room during open Q&A — shot for same-day digital updates and partner reporting.',
       },
       {
         src: '/images/ftb/6F1A2122.jpg',
         tag: '09 / COHORT CERTIFICATION & GRADUATION',
         aspect: 'landscape',
         caption:
-          'Graduation portrait celebrating women who completed the Trust Empowerment Programme financial literacy curriculum.',
+          'Graduates celebrating completion of the Trust Empowerment Programme curriculum.',
       },
     ],
     challenge:
@@ -410,8 +410,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     id: 'ucc-digital-literacy-women',
     slug: 'digital-skilling-for-women',
     index: '03',
-    shortName: 'Digital Skilling for Women in the Informal Sector',
-    titleLines: ['Digital Skilling for Women', 'in the Informal Sector'],
+    shortName: 'Digital Literacy for Women in the Informal Sector',
+    titleLines: ['Digital Literacy for Women', 'in the Informal Sector'],
     tabTagline: '25+ district documentary on women adapting to the digital age',
     sector: 'CLIENT: PENDA · PARTNERS: UCC · UCUSAF · MINISTRY OF ICT · ZIMBA WOMEN',
     badge: 'Film & TVC · Strategy & Campaigns',
@@ -423,9 +423,9 @@ export const CASE_STUDIES: CaseStudy[] = [
     ],
     status: 'FULL PROJECT',
     title:
-      'Digital Skilling for Women in the Informal Sector — 25+ District Documentary Production',
+      'Digital Literacy for Women in the Informal Sector — 25+ District Documentary Production',
     summary:
-      'Running from 2024 to 2026 for the Uganda Communications Commission (UCC), UCUSAF, the Ministry of ICT and National Guidance, and partners, Digital Skilling for Women in the Informal Sector taught women across Uganda practical digital skills to adapt and thrive in the digital age. Commissioned by implementing client Penda, Stratco developed the documentary concepts, travelled across 25+ districts to capture participant stories and video testimonials, and produced the full documentary chronicling how the sessions unfolded.',
+      '2,500+ women across 25+ Ugandan districts learning to grow small businesses with smartphones — documented by Stratco for Penda, UCC, UCUSAF and the Ministry of ICT through a programme film, testimonials and field photography.',
     insight:
       'Documenting digital transformation in the informal economy means looking beyond attendance numbers—developing authentic documentary storylines around market vendors, tailors, and community entrepreneurs using digital tools for the first time.',
     client: 'Penda (Implementing Organization)',
@@ -470,63 +470,63 @@ export const CASE_STUDIES: CaseStudy[] = [
         tag: '01 / HANDS-ON DIGITAL ADAPTATION',
         aspect: 'landscape',
         caption:
-          'Women in the informal sector practicing practical tablet and smartphone skills during the 2024–2026 national skilling rollout.',
+          'Women running small businesses practising practical smartphone and tablet skills during the 2024 – 2026 national rollout.',
       },
       {
         src: '/images/dlw/UCC0362.jpg',
         tag: '02 / DISTRICT SESSION DOCUMENTARY',
         aspect: 'portrait',
         caption:
-          'Full community hall training session for UCC, Ministry of ICT, and UCUSAF—documented by Stratco for implementing client Penda across 25+ districts.',
+          'Full community hall training session for UCC, UCUSAF and the Ministry of ICT — filmed by Stratco for Penda across 25+ districts.',
       },
       {
         src: '/images/dlw/UCC0C130.jpg',
         tag: '03 / PEER-TO-PEER DIGITAL LEARNING',
         aspect: 'landscape',
         caption:
-          'Close-up documentary frame of participants guiding one another through touch-screen digital literacy exercises.',
+          'Participants walking one another through hands-on smartphone exercises during a district workshop.',
       },
       {
         src: '/images/dlw/UCC00269.jpg',
         tag: '04 / SESSION MILESTONES & ENERGY',
         aspect: 'portrait',
         caption:
-          'Participants celebrating new digital milestones inside one of the regional training halls.',
+          'Participants celebrating practical breakthroughs inside one of the regional training halls.',
       },
       {
         src: '/images/dlw/UCC0117.jpg',
         tag: '05 / APPLIED DIGITAL TOOLS LAB',
         aspect: 'portrait',
         caption:
-          'Small-group circle exploring mobile commerce and communication tools to adapt informal businesses to the digital age.',
+          'Small-group circle testing mobile commerce and customer messaging tools built for daily trade.',
       },
       {
         src: '/images/dlw/UCCB114.jpg',
         tag: '06 / GRASSROOTS DISTRICT ARRIVAL',
         aspect: 'landscape',
         caption:
-          'Community participant registration outside a regional training site during the 25+ district documentary tour.',
+          'Morning registration outside a regional training hall during the 25+ district documentary tour.',
       },
       {
         src: '/images/dlw/UCC0C111.jpg',
         tag: '07 / MOBILE MEDIA & CONTENT SKILLS',
         aspect: 'landscape',
         caption:
-          'Cohort members testing tablet photography and digital communication workflows together.',
+          'Participants practising product photography and digital messaging side by side.',
       },
       {
         src: '/images/dlw/UCC00158.jpg',
         tag: '08 / STORIES & MENTORSHIP CIRCLES',
         aspect: 'portrait',
         caption:
-          'Mentorship and story-gathering session capturing how women entrepreneurs apply digital tools in daily trade.',
+          'Mentorship and story-gathering circle recording how participants put digital tools to work in their own businesses.',
       },
       {
         src: '/images/dlw/UCC3.jpg',
         tag: '09 / NATIONWIDE DISTRICT FOOTPRINT',
         aspect: 'landscape',
         caption:
-          'Exterior view of one of more than 50 district community venues covered across Uganda between 2024 and 2026.',
+          'Outside one of the 25+ district community venues filmed across Uganda between 2024 and 2026.',
       },
     ],
     challenge:

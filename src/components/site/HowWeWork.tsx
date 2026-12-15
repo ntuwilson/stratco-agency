@@ -169,7 +169,7 @@ export default function HowWeWork() {
                 <div className="s-hw__foot">
                   {i === STEPS.length - 1 && (
                     <a href="#contact" className="s-hw__link">
-                      <span aria-hidden="true">↳</span> Start a brief
+                      <span aria-hidden="true">↳</span> Share your brief
                     </a>
                   )}
                 </div>

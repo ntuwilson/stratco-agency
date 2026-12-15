@@ -7,11 +7,14 @@ export interface GalleryPhoto {
   caption: string;
 }
 
+type GalleryMode = 'editorial' | 'sheet';
+
 /**
- * Case photos: one wide lead image, then a grid. Any photo opens a full-screen
- * viewer with previous / next, the arrow keys and Esc.
+ * Case photos with ZettaJoule-inspired mode tabs (`Editorial` vs `Contact sheet`)
+ * and a full-screen keyboard-accessible viewer (arrows + Esc).
  */
 export default function CaseGallery({ photos }: { photos: GalleryPhoto[] }) {
+  const [mode, setMode] = useState<GalleryMode>('editorial');
   const [open, setOpen] = useState<number | null>(null);
   const lastTrigger = useRef<HTMLButtonElement | null>(null);
   const closeRef = useRef<HTMLButtonElement | null>(null);
@@ -48,29 +51,65 @@ export default function CaseGallery({ photos }: { photos: GalleryPhoto[] }) {
 
   if (photos.length === 0) return null;
 
-  // Lead photo plus an even set below (6 on a 3-column grid, else 4 or 2 on a
-  // 2-column grid) so rows never end with a single orphan; the viewer has all
+  // Editorial layout: wide lead + even grid below; Contact sheet shows every frame
   const rest = photos.length - 1;
   const shown = rest >= 6 ? 6 : rest >= 4 ? 4 : rest >= 2 ? 2 : rest;
-  const visible = photos.slice(0, 1 + shown);
-  const hidden = photos.length - visible.length;
+  const editorialVisible = photos.slice(0, 1 + shown);
+  const visible = mode === 'sheet' ? photos : editorialVisible;
+  const hidden = mode === 'editorial' ? photos.length - editorialVisible.length : 0;
 
   return (
     <>
-      <ul className={`s-gallery ${shown === 6 ? '' : 's-gallery--2'}`}>
+      <div className="zj-gallery-controls">
+        <div className="zj-tabs" role="tablist" aria-label="Gallery view">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={mode === 'editorial'}
+            className={`zj-tab ${mode === 'editorial' ? 'is-active' : ''}`}
+            onClick={() => setMode('editorial')}
+          >
+            Editorial
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={mode === 'sheet'}
+            className={`zj-tab ${mode === 'sheet' ? 'is-active' : ''}`}
+            onClick={() => setMode('sheet')}
+          >
+            Contact sheet ({photos.length})
+          </button>
+        </div>
+        <p className="zj-gallery-hint">Tap any frame to inspect full screen</p>
+      </div>
+
+      <ul
+        className={
+          mode === 'sheet'
+            ? 'zj-sheet-grid'
+            : `s-gallery ${shown === 6 ? '' : 's-gallery--2'}`
+        }
+      >
         {visible.map((p, i) => (
-          <li key={p.src} className={i === 0 ? 's-gallery__lead' : ''}>
+          <li
+            key={p.src}
+            className={mode === 'editorial' && i === 0 ? 's-gallery__lead' : ''}
+          >
             <button
               type="button"
-              className="s-gallery__item"
+              className="s-gallery__item zj-gallery-item"
               onClick={(e) => {
                 lastTrigger.current = e.currentTarget;
                 setOpen(i);
               }}
-              aria-label={`Open photo ${i + 1} of ${photos.length}`}
+              aria-label={`Open photo ${i + 1} of ${photos.length}: ${p.caption}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.src} alt={p.caption} loading="lazy" />
+              <span className="zj-gallery-item__idx" aria-hidden="true">
+                {String(i + 1).padStart(2, '0')}
+              </span>
             </button>
           </li>
         ))}
@@ -79,13 +118,15 @@ export default function CaseGallery({ photos }: { photos: GalleryPhoto[] }) {
       {hidden > 0 && (
         <button
           type="button"
-          className="s-btn s-btn--outline s-gallery__more"
-          onClick={(e) => {
-            lastTrigger.current = e.currentTarget;
-            setOpen(visible.length);
-          }}
+          className="zj-split-btn zj-gallery-more"
+          onClick={() => setMode('sheet')}
         >
-          View all {photos.length} photos
+          <span className="zj-split-btn__icon" aria-hidden="true">
+            +
+          </span>
+          <span className="zj-split-btn__label">
+            Show all {photos.length} frames
+          </span>
         </button>
       )}
 
@@ -107,12 +148,16 @@ export default function CaseGallery({ photos }: { photos: GalleryPhoto[] }) {
             <span aria-hidden="true">✕</span>
           </button>
 
-          <figure className="s-viewer__frame" onClick={(e) => e.stopPropagation()}>
+          <figure
+            className="s-viewer__frame"
+            onClick={(e) => e.stopPropagation()}
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={photos[open].src} alt={photos[open].caption} />
             <figcaption>
               <span>
-                {open + 1} / {photos.length}
+                {String(open + 1).padStart(2, '0')} /{' '}
+                {String(photos.length).padStart(2, '0')}
               </span>
               {photos[open].caption}
             </figcaption>

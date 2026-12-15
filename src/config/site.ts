@@ -3,10 +3,10 @@ export const SITE_URL = 'https://stratcoug.com';
 export const SITE_NAME = 'Stratco';
 
 export const SITE_TITLE =
-  'Stratco — Strategic Creative & Production House, Kampala';
+  'Stratco — Strategy, film and live production in Kampala';
 
 export const SITE_DESCRIPTION =
-  'Kampala creative and production house: strategy, TVCs and film, brand campaigns and live broadcast production, all under one roof.';
+  'One team from the brief to the live room. Campaigns, documentary films and national events planned, built and run in-house in Kampala.';
 
 export const OG_IMAGE = '/og.jpg';
 

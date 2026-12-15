@@ -75,7 +75,7 @@ export default async function ProjectDetailPage({
     notFound();
   }
   const item = CASES[index];
-  const next = CASES[(index + 1) % CASES.length];
+  const related = CASES.filter((c) => c.slug !== item.slug);
 
   const caseJsonLd = {
     '@context': 'https://schema.org',
@@ -101,7 +101,7 @@ export default async function ProjectDetailPage({
         photos={project.gallery
           .filter((g) => g.src !== project.image)
           .map((g) => ({ src: g.src, caption: g.caption }))}
-        next={next}
+        related={related}
       />
     </>
   );

@@ -63,7 +63,7 @@ export default function Sectors() {
       <div className="container">
         <div className="s-head s-head--split">
           <h2 id="sectors-heading" className="s-hw__title">
-            Sectors we serve
+            Who we work with
           </h2>
           <p className="s-head__intro">{SECTORS_INTRO}</p>
         </div>
@@ -79,8 +79,15 @@ export default function Sectors() {
                   photo ? '' : 's-sec__panel--plain'
                 }`}
                 style={{ '--i': i } as React.CSSProperties}
-                onMouseEnter={() => setActive(i)}
-                onFocus={() => setActive(i)}
+                onMouseEnter={() => {
+                  if (
+                    typeof window !== 'undefined' &&
+                    window.matchMedia('(hover: hover) and (min-width: 901px)')
+                      .matches
+                  ) {
+                    setActive(i);
+                  }
+                }}
               >
                 {photo && (
                   // eslint-disable-next-line @next/next/no-img-element

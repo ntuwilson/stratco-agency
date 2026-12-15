@@ -9,8 +9,8 @@ import CampaignCheck from '@/components/site/CampaignCheck';
 import { SOCIAL_LINKS } from '@/config/social';
 import HowWeWork from '@/components/site/HowWeWork';
 import Sectors from '@/components/site/Sectors';
+import WorkCards from '@/components/site/WorkCards';
 import Reveal from '@/components/site/Reveal';
-import { CASE_STUDIES } from '@/data/stratcoData';
 import {
   CASES,
   CHECK,
@@ -21,10 +21,6 @@ import {
   WATCH,
   WHY,
 } from '@/data/siteCopy';
-
-function caseImage(slug: string) {
-  return CASE_STUDIES.find((c) => c.slug === slug)?.image ?? '';
-}
 
 /**
  * Home page, in the blueprint's order:
@@ -68,61 +64,71 @@ export default function StratcoHome() {
           </div>
         </section>
 
-        {/* 3. Why we exist */}
-        <section id="why" className="s-section s-section--tint">
-          <div className="container s-split">
-            <div className="s-split__text">
-              <p className="s-label">{WHY.label}</p>
-              <h2 className="s-h2">{WHY.heading}</h2>
-              <p className="s-lead">{WHY.body}</p>
-              <ul className="s-points">
-                {WHY.points.map((p) => (
-                  <li key={p.title}>
-                    <strong>{p.title}</strong> {p.text}
+        {/* 3. Why Stratco — balanced architectural editorial split */}
+        <section id="why" className="s-section s-section--tint zj-why">
+          <div className="container">
+            <div className="zj-why__head">
+              <div>
+                <p className="zj-dot-label">
+                  <span className="zj-dot" aria-hidden="true" />
+                  {WHY.label}
+                </p>
+                <h2 className="zj-h2">{WHY.heading}</h2>
+              </div>
+              <p className="zj-case-lead zj-why__lead">{WHY.body}</p>
+            </div>
+
+            <div className="zj-why__grid">
+              <figure className="zj-why__media">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/ucc/0R7A9106.jpg"
+                  alt="LED stage built by Stratco for the Data Protection & Privacy CEO Conference 2025 in Kampala"
+                  loading="lazy"
+                />
+                <figcaption className="zj-why__cap">
+                  <span className="zj-dot" aria-hidden="true" />
+                  <span>
+                    Data Protection &amp; Privacy CEO Conference · Kampala —
+                    stage, LED &amp; broadcast by Stratco
+                  </span>
+                </figcaption>
+              </figure>
+
+              <ol className="zj-why__pillars">
+                {WHY.points.map((p, idx) => (
+                  <li key={p.title} className="zj-why__pillar">
+                    <span className="zj-why__num">0{idx + 1}</span>
+                    <div className="zj-why__pillar-body">
+                      <h3>{p.title}</h3>
+                      <p>{p.text}</p>
+                    </div>
                   </li>
                 ))}
-              </ul>
+              </ol>
             </div>
-            <figure className="s-split__media">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/ucc/0R7A9106.jpg"
-                alt="LED stage built by Stratco for the Data Protection & Privacy CEO Conference 2025 in Kampala"
-                loading="lazy"
-              />
-            </figure>
           </div>
         </section>
 
-        {/* 4. Selected work */}
+        {/* 4. Selected work — ZettaJoule featured split + matched 2-col grid */}
         <section id="work" className="s-section s-section--light">
           <div className="container">
             <div className="s-head">
-              <h2 className="s-h2">Selected work</h2>
-              <a href="/work/" className="s-btn s-btn--outline">
-                See the work
+              <div>
+                <p className="zj-dot-label">
+                  <span className="zj-dot" aria-hidden="true" />
+                  Selected work
+                </p>
+                <h2 className="s-h2">Built across Uganda.</h2>
+              </div>
+              <a href="/work/" className="zj-split-btn">
+                <span className="zj-split-btn__icon" aria-hidden="true">
+                  →
+                </span>
+                <span className="zj-split-btn__label">All projects</span>
               </a>
             </div>
-            <ul className="s-cards s-rail">
-              {CASES.map((c) => (
-                <li key={c.slug}>
-                  <a href={`/work/${c.slug}/`} className="s-card">
-                    <div className="s-card__media">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={caseImage(c.slug)} alt={c.name} loading="lazy" />
-                    </div>
-                    <div className="s-card__body">
-                      <p className="s-card__figure">
-                        <span>{c.figure.value}</span> {c.figure.label}
-                      </p>
-                      <h3 className="s-card__title">{c.name}</h3>
-                      <p className="s-card__text">{c.oneLine}</p>
-                      <p className="s-card__meta">{c.year}</p>
-                    </div>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <WorkCards cases={CASES} featured headingTag="h3" />
           </div>
         </section>
 
@@ -133,7 +139,7 @@ export default function StratcoHome() {
         <section id="services" className="s-section s-section--light">
           <div className="container">
             <div className="s-head">
-              <h2 className="s-h2">What we do</h2>
+              <h2 className="s-h2">Three disciplines. One crew.</h2>
             </div>
             <ol className="s-grid3">
               {SERVICES.map((s, i) => (

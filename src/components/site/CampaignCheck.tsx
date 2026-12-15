@@ -162,7 +162,7 @@ export default function CampaignCheck() {
       >
         {step < 0 && (
           <div className="s-checkcard__intro">
-            <p className="s-checkcard__step">What we&rsquo;ll ask about</p>
+            <p className="s-checkcard__step">Six areas we check</p>
             <ol className="s-checkcard__areas">
               {QUESTIONS.map((item) => (
                 <li key={item.area}>{item.areaName}</li>
@@ -176,7 +176,7 @@ export default function CampaignCheck() {
               {CHECK.button} <span aria-hidden="true">→</span>
             </button>
             <p className="s-checkcard__note">
-              Takes about a minute · Free · No sign-up
+              About a minute · Free · No sign-up
             </p>
           </div>
         )}
@@ -294,7 +294,7 @@ export default function CampaignCheck() {
                 className="s-btn s-btn--primary"
                 onClick={talkToUs}
               >
-                Talk to us about this campaign
+                Share these notes with us
               </button>
               <button
                 type="button"

@@ -2,28 +2,21 @@
 
 import { useEffect } from 'react';
 
-// Elements that rise in as they scroll into view; siblings are staggered
+// Elements that rise in on vertical scroll. Horizontal rail items (.s-vcard,
+// .s-hw__pair) and gallery tiles stay visible immediately so off-screen slides
+// never remain stuck at opacity 0 on mobile.
 const SELECTOR = [
   '.s-section .s-h2',
   '.s-section .s-label',
   '.s-hw__title',
   '.s-head__intro',
-  '.s-partner',
-  '.s-card',
   '.s-service',
-  '.s-hw__pair',
-  '.s-vcard',
-  '.s-split__media',
-  '.s-case-block',
   '.s-watch__film',
   '.s-checkcard',
-  '.s-gallery > li',
 ].join(',');
 
 /**
- * Shared scroll reveal: fade and rise with an expo-out ease, staggered
- * within each group. Content is visible until this runs (no-JS safe), and
- * nothing moves for visitors who prefer reduced motion.
+ * Shared scroll reveal: fast, subtle rise with zero lag on mobile scrolling.
  */
 export default function Reveal() {
   useEffect(() => {
@@ -31,7 +24,6 @@ export default function Reveal() {
     if (!('IntersectionObserver' in window)) return;
 
     const els = Array.from(document.querySelectorAll<HTMLElement>(SELECTOR));
-    // Stagger by position among revealable siblings
     els.forEach((el) => {
       const siblings = el.parentElement
         ? Array.from(el.parentElement.children).filter((c) =>
@@ -39,9 +31,8 @@ export default function Reveal() {
           )
         : [];
       const idx = Math.max(0, siblings.indexOf(el));
-      el.style.setProperty('--reveal-delay', `${Math.min(idx, 8) * 70}ms`);
-      // Already on screen at load: leave it shown, so nothing blinks
-      if (el.getBoundingClientRect().top < window.innerHeight) {
+      el.style.setProperty('--reveal-delay', `${Math.min(idx, 5) * 50}ms`);
+      if (el.getBoundingClientRect().top < window.innerHeight * 1.05) {
         el.classList.add('is-in');
       }
       el.classList.add('s-reveal');
@@ -57,7 +48,7 @@ export default function Reveal() {
           }
         });
       },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
+      { rootMargin: '0px 0px 60px 0px', threshold: 0 }
     );
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();

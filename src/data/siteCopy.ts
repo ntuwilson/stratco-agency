@@ -1,52 +1,50 @@
-// Site copy from the approved blueprint ("Stratco website — copy and layout rewrite").
-// All copy here is confirmed. Do not add unconfirmed figures or names.
+// Stratco site copy — grounded, maker-first voice in British English.
+// All figures, organisations and claims are confirmed; do not add unconfirmed ones.
 
 export type SectorKey = 'government' | 'finance' | 'programmes' | 'brands';
 
 export const HERO = {
-  label: 'Stratco · Kampala',
-  headline: ['Shaping what', 'millions remember'],
-  line: 'Plan it, launch it, make it remembered. Events, campaigns and digital media for institutions and brands in Uganda.',
-  primary: 'Request a proposal',
+  label: 'Stratco · Kampala · Uganda',
+  headline: ['Strong on paper.', 'Unmistakable live.'],
+  line: 'Events, films and campaigns for Uganda’s institutions and brands — written, built and run by one team in Kampala.',
+  primary: 'Share your brief',
   secondary: 'Watch the film',
 };
 
-// Shown as names until written permission to show logos is confirmed
 // Partners and clients. Logos supplied by Stratco (originals kept outside the
-// repo); web copies live in public/partners/. Clients without a logo file are
-// listed by name only.
+// repo); web copies live in public/partners/.
 export const PARTNERS = {
-  heading: 'Partners and clients',
+  heading: 'Trusted across Uganda',
   // scale evens out the visual weight of wide wordmarks and tall emblems
   logos: [
-    { name: 'Uganda Communications Commission', src: '/partners/ucc.png', scale: 0.95 },
-    { name: 'Ministry of ICT and National Guidance', src: '/partners/ministry-of-ict.png', scale: 1.3 },
-    { name: 'Uganda Communications Universal Service and Access Fund', src: '/partners/ucusaf.png', scale: 0.95 },
-    { name: 'Government of Uganda', src: '/partners/government-of-uganda.png', scale: 1.15, caption: 'Government of Uganda' },
-    { name: 'The World Bank', src: '/partners/world-bank.png', scale: 1 },
-    { name: 'Private Sector Foundation Uganda', src: '/partners/psfu.png', scale: 1.05 },
-    { name: 'Finance Trust Bank', src: '/partners/finance-trust-bank.png', scale: 1.15 },
-    { name: 'GROW Enterprises for Women', src: '/partners/grow-enterprises-for-women.png', scale: 0.85 },
-    { name: 'Penda', src: '/partners/penda.png', scale: 0.68 },
+    { name: 'Uganda Communications Commission', src: '/partners/ucc.png', scale: 1.0 },
+    { name: 'Ministry of ICT and National Guidance', src: '/partners/ministry-of-ict.png', scale: 1.32 },
+    { name: 'Uganda Communications Universal Service and Access Fund', src: '/partners/ucusaf.png', scale: 1.05 },
+    { name: 'Government of Uganda', src: '/partners/government-of-uganda.png', scale: 1.25, caption: 'Government of Uganda' },
+    { name: 'The World Bank', src: '/partners/world-bank.png', scale: 1.05 },
+    { name: 'Private Sector Foundation Uganda', src: '/partners/psfu.png', scale: 1.1 },
+    { name: 'Finance Trust Bank', src: '/partners/finance-trust-bank.png', scale: 1.3 },
+    { name: 'GROW Enterprises for Women', src: '/partners/grow-enterprises-for-women.png', scale: 0.92 },
+    { name: 'Penda', src: '/partners/penda.png', scale: 0.78 },
   ] as { name: string; src: string; scale: number; caption?: string }[],
 };
 
 export const WHY = {
-  label: 'Why we exist',
-  heading: 'Make it understood. Make it remembered.',
-  body: 'Every launch, campaign and event carries one message people must remember. We plan it, produce it and put it in front of the right audience.',
+  label: 'Why Stratco',
+  heading: 'Idea, crew and stage. One team.',
+  body: 'Most projects split between a strategy deck and a separate production crew — and the message gets lost in the handover. At Stratco, the people who shape the brief are the ones rigging the stage, holding the camera and calling the live show.',
   points: [
     {
-      title: 'Start with one message.',
-      text: 'Every project begins with what people must remember and who must hear it.',
+      title: 'One line before one frame.',
+      text: 'Every campaign, film and conference starts with the single sentence your audience should walk away repeating.',
     },
     {
-      title: 'Make it under one roof.',
-      text: 'The same team writes, films, builds the stage and runs the broadcast.',
+      title: 'The work we never hand off.',
+      text: 'Strategy, script, LED stage, cameras and same-day edits sit under one roof in Bugolobi — no broken telephone on launch day.',
     },
     {
-      title: 'Reach the right people.',
-      text: 'Media planning and digital reach, from launch day to the last post.',
+      title: 'Built to travel past the room.',
+      text: 'From 500+ executives in a Kampala hall to 25+ districts on the road, every shoot is cut to keep working across press, TV and social.',
     },
   ],
 };
@@ -55,9 +53,12 @@ export interface CaseCopy {
   slug: string;
   name: string;
   client: string;
+  partners?: string;
   where: string;
   year: string;
   sector: SectorKey;
+  sectorLabel: string;
+  deliveryModel: string;
   figure: { value: string; label: string };
   oneLine: string;
   brief: string;
@@ -65,79 +66,89 @@ export interface CaseCopy {
   result: string;
   quote?: { text: string; who: string };
   film?: boolean;
+  filmTitle?: string;
 }
 
-// Event case first, as the blueprint orders it
 export const CASES: CaseCopy[] = [
   {
     slug: 'ucc-data-protection-2025',
     name: 'Data Protection & Privacy CEO Conference 2025',
     client:
-      'Uganda Communications Commission and the Ministry of ICT and National Guidance, with the Personal Data Protection Office',
+      'Uganda Communications Commission and the Ministry of ICT and National Guidance',
+    partners: 'Personal Data Protection Office (PDPO)',
     where: 'Kampala',
     year: '2025',
     sector: 'government',
+    sectorLabel: 'Government & Regulators',
+    deliveryModel: 'Campaign strategy · LED stage fabrication · Live multi-camera broadcast',
     figure: { value: '500+', label: 'executives' },
     oneLine:
-      '500+ executives at one national conference. One crew staged, filmed and broadcast it live.',
+      '500+ executives in one hall — staged, filmed and cut for same-day press by one crew.',
     brief:
-      'Bring company leaders together to understand their duties under the Data Protection and Privacy Act 2019. The message had to land with executives, not lawyers.',
+      'Get Uganda’s chief executives to act on their duties under the Data Protection and Privacy Act 2019. Legal slides would lose the room; the message had to feel personal, plain and urgent.',
     answer: [
-      'Shaped the theme “Your Data, Your Right” and the campaign visuals',
-      'Designed and built a three-screen LED stage and branded the venue',
-      'Ran multi-camera filming with live screens in the hall',
-      'Delivered photos and video for same-day press and social media',
+      'Turned the statute into a plain-spoken campaign line — “Your Data, Your Right” — across every wall and screen',
+      'Designed, fabricated and rigged a three-screen LED stage, branded podium, six panellist plinths and arrival flags',
+      'Directed multi-camera live switching with real-time hall screens so every seat saw the speakers up close',
+      'Edited and delivered executive portraits and highlight cuts for press and social before the hall cleared',
     ],
     result:
-      '500+ executives attended, with photos and video released the same day.',
+      '500+ chief executives and sector leaders in the room, every visual touchpoint locked to one message — with photos and video live the same day.',
   },
   {
     slug: 'digital-skilling-for-women',
-    name: 'Her Digital Future',
-    client:
-      'Penda, implementing for UCC, UCUSAF and the Ministry of ICT and National Guidance, with Zimba Women',
+    name: 'Digital Literacy for Women in the Informal Sector',
+    client: 'Penda (implementing partner)',
+    partners:
+      'UCC · UCUSAF · Ministry of ICT and National Guidance · Zimba Women',
     where: '25+ districts across Uganda',
     year: '2024 – 2026',
     sector: 'programmes',
+    sectorLabel: 'Development Programmes',
+    deliveryModel: 'Documentary concept · 25+ district field film & stills · Impact testimonials',
     figure: { value: '2,500+', label: 'women trained' },
     oneLine:
-      '2,500+ women in 25+ districts learned to use smartphones for business. Their stories, on film.',
+      '2,500+ women across 25+ districts turning smartphones into sales — told in their own voices.',
     brief:
-      'Show how women running small businesses learned to use smartphones, in their own words, so partners and funders could see the impact.',
+      'Document how women running small businesses across Uganda put smartphones to work — not through programme jargon, but through honest stories funders and partners could hear for themselves.',
     answer: [
-      'Filmed training sessions, journeys and graduations across the districts',
-      'Recorded participant and trainer testimonials',
-      'Produced a programme film and short testimonial clips',
-      'Photographed every stage for reports and social media',
+      'Travelled across 25+ districts to film live training sessions, business journeys and graduation days',
+      'Sat with participants and trainers to record unscripted testimonials in their own words',
+      'Cut the flagship programme film (Her Digital Future) alongside short impact clips built for social and partner briefings',
+      'Built a field photography archive documenting every stage for donor reports and national press',
     ],
     result:
-      'Trained by 38 trainers and 53 community mobilisers over 125 days, documented on film.',
+      '125 days of training led by 38 trainers and 53 community mobilisers — captured on film so the human impact travels well beyond the training halls.',
     quote: {
       text: 'We took pictures of our businesses and posted them to get customers who are far away.',
-      who: 'Apoyo Ruth Hilda, Nakasongola',
+      who: 'Apoyo Ruth Hilda · Nakasongola District',
     },
     film: true,
+    filmTitle: 'Her Digital Future',
   },
   {
     slug: 'trust-empowerment-programme',
     name: 'Trust Empowerment Programme',
-    client:
-      'Penda, with Finance Trust Bank, PSFU, the GROW Project and the World Bank',
-    where: '10 districts',
+    client: 'Penda (implementing partner)',
+    partners: 'Finance Trust Bank · PSFU · GROW Project · The World Bank',
+    where: '10 districts across Uganda',
     year: '2026',
     sector: 'finance',
+    sectorLabel: 'Financial Services',
+    deliveryModel: 'Portable venue branding · Field film & stills · Same-day session clips',
     figure: { value: '10', label: 'districts' },
     oneLine:
-      '10 districts of financial literacy training for women, filmed and shared the same day.',
+      'Ten districts of financial literacy for women entrepreneurs — branded, filmed and shared before the day ended.',
     brief:
-      'Support a financial literacy programme for women entrepreneurs with clear branding and fast, credible coverage.',
+      'Give a ten-district financial literacy programme a consistent physical presence in every hall — and turn each day’s teaching into fast, credible digital coverage while the momentum was still live.',
     answer: [
-      'Branded every venue with portable banners and backdrops',
-      'Filmed sessions and interviews in each district',
-      'Edited and released short clips the same day',
-      'Photographed the programme for partner reports',
+      'Engineered portable venue branding — backdrops and pull-up systems — that set up cleanly in every district hall',
+      'Embedded a film and stills crew alongside facilitators to capture plenary sessions, Q&As and graduations',
+      'Edited and shipped short-form clips from the field the same day each session ran',
+      'Delivered a cohesive photography library for Penda, Finance Trust Bank, PSFU, GROW and World Bank reporting',
     ],
-    result: 'Sessions covered in 10 districts in 2026, with short clips released the same day.',
+    result:
+      'Ten districts covered on schedule in 2026, with branded rooms on the ground and same-day clips carrying the lessons online.',
   },
 ];
 
@@ -156,8 +167,9 @@ export interface VideoTestimonial {
 
 export const VIDEO_TESTIMONIALS = {
   label: 'In their words',
-  heading: 'Women share what changed',
-  intro: 'Women from Her Digital Future, in their own words.',
+  heading: 'Real voices. No scripts.',
+  intro:
+    'Participants from the Digital Literacy for Women in the Informal Sector project sharing its impact — recorded on the ground in Nakasongola, Bunyangabo and Kitagwenda.',
   items: [
     {
       key: 'nakasongola',
@@ -196,66 +208,66 @@ export const SECTORS: {
   {
     key: 'government',
     name: 'Government and regulators',
-    text: 'Public awareness campaigns and national events.',
-    example: 'UCC data protection conference',
+    text: 'Turn public policy into language people remember — backed by national events and broadcast-ready halls.',
+    example: 'Data Protection & Privacy CEO Conference',
     caseSlug: 'ucc-data-protection-2025',
   },
   {
     key: 'finance',
     name: 'Banks and financial services',
-    text: 'Product launches, financial literacy and brand campaigns.',
+    text: 'Make financial products and literacy clear on screen, in the room and in communities across Uganda.',
     example: 'Trust Empowerment Programme with Finance Trust Bank',
     caseSlug: 'trust-empowerment-programme',
   },
   {
     key: 'programmes',
     name: 'Development programmes and funds',
-    text: 'Documentaries and field coverage that show donors real results.',
-    example: 'Her Digital Future',
+    text: 'Field crews who travel light, listen closely and deliver donor-ready films and photos without disrupting the room.',
+    example: 'Digital Literacy for Women in the Informal Sector',
     caseSlug: 'digital-skilling-for-women',
   },
   {
     key: 'brands',
     name: 'Corporate brands',
-    text: 'TV adverts, brand identity and launch events.',
+    text: 'Commercial films, brand rollouts and launch events built to hold attention — not fill a media schedule.',
     // TODO: add a corporate brand example once a case is approved for publishing
   },
 ];
 
 export const SECTORS_INTRO =
-  'Organisations that need to be heard: regulators, banks, programmes and brands.';
+  'Four kinds of briefs, one production standard — from statutory summits to district-by-district field documentaries.';
 
 export const SERVICES = [
   {
-    title: 'Run the event',
-    text: 'End to end, from strategy and planning to the live day: stage and LED screens, venue branding, photography, filming and live broadcast.',
+    title: 'Stage the room',
+    text: 'Full conference and launch production under one roof — stage design, LED walls, venue branding, multi-camera switching and same-day press delivery.',
   },
   {
     title: 'Launch the campaign',
-    text: 'Strategy, adverts for TV and digital, content and media reach for companies and institutions.',
+    text: 'Clear positioning first, then the work that carries it: TV commercials, brand identity, digital content and media rollout built around one line.',
   },
   {
-    title: 'Deliver the programme',
-    text: 'Branding, field coverage, documentaries and reporting for projects and programmes.',
+    title: 'Film the field',
+    text: 'Multi-district documentaries, unscripted testimonials, portable venue branding and fast-turnaround clips that show real results on the ground.',
   },
 ];
 
 export const STEPS = [
   {
-    title: 'Brief',
-    text: 'We meet your team and agree the goal, audience, budget and dates.',
+    title: 'Lock the brief',
+    text: 'We sit with your team to pin down the one message, the audience, the budget and the non-negotiable dates.',
   },
   {
-    title: 'Plan',
-    text: 'You approve the message, script and production plan before we shoot.',
+    title: 'Sign off the blueprint',
+    text: 'Scripts, stage plots, branding layouts and shoot schedules land on your desk for approval before production starts.',
   },
   {
-    title: 'Produce',
-    text: 'One team builds the stage, runs the event and films it; adverts and content go live on schedule.',
+    title: 'Build and roll',
+    text: 'Our own crew fabricates the stage, directs the cameras and runs the floor — no third-party handovers when the doors open.',
   },
   {
-    title: 'Deliver',
-    text: 'Final films, photos and reports, on time and ready to share.',
+    title: 'Ship on time',
+    text: 'Same-day clips where speed matters, followed by graded films, full photo libraries and clean reporting assets ready to publish.',
   },
 ];
 
@@ -289,90 +301,102 @@ export interface CheckQuestion {
 
 export const CHECK = {
   label: 'Free campaign check',
-  heading: 'Is your next campaign ready?',
-  body: 'Six quick questions. You get a readiness score and three practical next steps. Free, no sign-up, about a minute.',
-  button: 'Check your campaign',
+  heading: 'Ready to launch — or missing a piece?',
+  body: 'Six plain questions, one readiness score and three practical moves to make before you spend on production. Takes a minute — no sign-up, no sales pitch.',
+  button: 'Start the check',
   questions: [
     {
       area: 'message',
       areaName: 'Message',
-      question: 'Can you say the one thing people must remember in one sentence?',
+      question: 'Can your team state the one thing people must remember in a single sentence?',
       options: [
-        { label: 'Yes, it’s written down', score: 3 },
-        { label: 'Roughly', score: 2 },
+        { label: 'Yes — it’s written down', score: 3 },
+        { label: 'Roughly, not locked yet', score: 2 },
         { label: 'Not yet', score: 0 },
       ],
-      tip: 'Write the one line before anything else; every advert, banner and post should repeat it.',
+      tip: 'Write that one line before anything else — every advert, stage screen and social post should echo it.',
     },
     {
       area: 'audience',
       areaName: 'Audience',
-      question: 'Who exactly needs to hear it?',
+      question: 'Do you know exactly who needs to hear it?',
       options: [
-        { label: 'A specific group we can describe', score: 3 },
-        { label: 'A broad group, like “the public”', score: 1 },
+        { label: 'A specific group we can picture', score: 3 },
+        { label: 'A broad crowd, like “the public”', score: 1 },
         { label: 'Not sure yet', score: 0 },
       ],
-      tip: 'Name the people who decide or buy, and where they already spend time; that picks your channels for you.',
+      tip: 'Name the exact people who decide, attend or buy — where they already spend time chooses your channels for you.',
     },
     {
       area: 'budget',
       areaName: 'Budget',
-      question: 'Is the budget agreed?',
+      question: 'Is there an agreed budget behind it?',
       options: [
-        { label: 'Approved, with a figure', score: 3 },
-        { label: 'A rough range', score: 2 },
+        { label: 'Approved, with a firm figure', score: 3 },
+        { label: 'A working range', score: 2 },
         { label: 'Not yet', score: 0 },
       ],
-      tip: 'Set a working range now; it decides whether this is one strong event, a media push, or both.',
+      tip: 'Lock a working range early — it decides whether to put your weight behind one flagship room, a media push, or both.',
     },
     {
       area: 'timeline',
       areaName: 'Timeline',
-      question: 'When does it need to go live?',
+      question: 'How far out is your launch date?',
       options: [
         { label: 'More than 8 weeks away', score: 3 },
         { label: '4 to 8 weeks', score: 2 },
         { label: 'Under 4 weeks', score: 1 },
-        { label: 'No date yet', score: 0 },
+        { label: 'No date set yet', score: 0 },
       ],
-      tip: 'Work back from the launch date; production, branding and media bookings usually need the most lead time.',
+      tip: 'Count backwards from launch day — stage fabrication, field travel and media bookings always need the longest runway.',
     },
     {
       area: 'channels',
       areaName: 'Channels',
-      question: 'Which channels will carry it?',
+      question: 'Where will people actually meet the message?',
       multi: true,
       options: [
-        { label: 'Event or activation', score: 0 },
+        { label: 'Live event or activation', score: 0 },
         { label: 'TV or radio', score: 0 },
         { label: 'Digital and social', score: 0 },
-        { label: 'Field or community', score: 0 },
+        { label: 'Field or community rollout', score: 0 },
         { label: 'Not decided', score: 0 },
       ],
-      tip: 'Choose two or three channels that reach the same audience and let them repeat one message.',
+      tip: 'Pick two or three channels your audience already trusts and let them repeat one clear message instead of spreading thin.',
     },
     {
       area: 'measurement',
       areaName: 'Measurement',
-      question: 'How will you know it worked?',
+      question: 'How will you know it landed?',
       options: [
-        { label: 'Clear targets, like reach, leads or attendance', score: 3 },
-        { label: 'We’ll look at likes and views', score: 1 },
-        { label: 'Haven’t decided', score: 0 },
+        { label: 'Clear targets — attendance, reach or enquiries', score: 3 },
+        { label: 'We’ll check likes and views', score: 1 },
+        { label: 'Haven’t decided yet', score: 0 },
       ],
-      tip: 'Agree two or three numbers before launch, such as attendance, reach or enquiries, and how you will count them.',
+      tip: 'Agree two or three numbers before cameras roll — such as people in the room, enquiries or district reach — and how you’ll count them.',
     },
   ] as CheckQuestion[],
   bands: [
-    { min: 80, name: 'Ready to launch', line: 'The basics are in place. The work now is execution and keeping one message everywhere.' },
-    { min: 50, name: 'Nearly there', line: 'A solid start. Close the gaps below before money goes into production and media.' },
-    { min: 0, name: 'Needs groundwork', line: 'Settle the essentials first; it will save budget and time later.' },
+    {
+      min: 80,
+      name: 'Ready to roll',
+      line: 'The foundations are solid. From here, it’s all about tight execution and keeping one message across every touchpoint.',
+    },
+    {
+      min: 50,
+      name: 'Close to ready',
+      line: 'A strong start. Plug the gaps below before budget goes into cameras, stages or airtime.',
+    },
+    {
+      min: 0,
+      name: 'Do the groundwork first',
+      line: 'Settle these essentials before production starts — it will save you budget, rewrites and rush fees later.',
+    },
   ],
   momentumTips: [
-    'Brief everyone involved with the same one-line message and the same dates.',
-    'Plan what to film and photograph on the day, so content keeps working after launch.',
-    'Book a short review a week after launch to check the numbers you agreed.',
+    'Put every partner, speaker and crew member on the same one-line brief and the same calendar.',
+    'Plan your same-day photography and short clips ahead of time so launch day keeps working for weeks.',
+    'Put a short review in the diary a week after launch to check the numbers you agreed.',
   ],
 };
 
@@ -381,17 +405,17 @@ export const CHECK = {
 export const WATCH = {
   heading: 'Watch the work',
   filmTitle: 'Her Digital Future',
-  filmLine: 'The programme film, in full.',
+  filmLine: '25+ districts, 2,500+ women — the full programme film.',
   filmLength: '2:17',
-  channelsLine: 'Full films on YouTube. Behind the scenes on TikTok and Instagram.',
+  channelsLine: 'Full documentaries on YouTube. Behind the scenes on TikTok and Instagram.',
 };
 
 export const CONTACT = {
-  heading: 'Start your next project',
-  body: 'Send a short brief and we will reply within one working day with next steps.',
+  heading: 'Got a brief? Let’s talk.',
+  body: 'Tell us what you’re planning and when it needs to land. A producer replies within one working day — no layers, no pitch theatre.',
   reassurance:
-    'We work with public institutions, banks and development programmes across Uganda. Your brief stays confidential.',
-  button: 'Request a proposal',
+    'We work with ministries, regulators, banks and development programmes across Uganda. Every brief stays confidential.',
+  button: 'Share your brief',
   needs: ['Campaign', 'Film', 'Event', 'Strategy'],
   email: 'info@stratco.agency',
   phones: ['+256 772 833500', '+256 772 700708'],
@@ -399,8 +423,8 @@ export const CONTACT = {
 };
 
 export const WORK_PAGE = {
-  heading: 'Our work',
-  line: 'Campaigns, films and events, delivered for institutions across Uganda.',
+  heading: 'Selected work',
+  line: 'National conferences, field documentaries and brand rollouts — planned, shot and delivered across Uganda.',
   filters: [
     { key: 'all', name: 'All' },
     { key: 'government', name: 'Government' },

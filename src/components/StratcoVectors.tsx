@@ -108,7 +108,8 @@ export function StratcoWordmark({
         <text
           x="66"
           y="62"
-          fill={colors.sub}
+          className={isAdaptive ? 'logo-sub-fill' : undefined}
+          fill={isAdaptive ? undefined : colors.sub}
           fontFamily="var(--font-brand), Montserrat, sans-serif"
           fontSize="10.8"
           fontWeight="500"

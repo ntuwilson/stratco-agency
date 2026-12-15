@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { OG_IMAGE, SITE_NAME } from '@/config/site';
 
 const description =
-  'Selected Stratco projects: national campaigns, documentaries, live broadcast summits and brand rollouts across Uganda.';
+  'National conferences, field documentaries and brand rollouts — planned, shot and delivered by one team across Uganda.';
 
 // /work/page.tsx is a client component, so its metadata lives here.
 // openGraph replaces the root one rather than merging, so it is complete here.

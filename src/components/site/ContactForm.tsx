@@ -163,7 +163,7 @@ export default function ContactForm() {
         <textarea
           id="cf-brief"
           rows={4}
-          placeholder="Goal, audience, location and key dates"
+          placeholder="Goal, audience, location and any fixed dates"
           value={brief}
           onChange={(e) => setBrief(e.target.value)}
         />
@@ -178,7 +178,7 @@ export default function ContactForm() {
 
       {mailtoHref && (
         <p className="s-form__dispatch" role="status">
-          Brief ready. If your email app didn’t open,{' '}
+          Your brief is ready. If your email app didn’t open,{' '}
           <button type="button" className="s-link" onClick={copyBrief}>
             {copied ? 'copied' : 'copy it'}
           </button>{' '}
